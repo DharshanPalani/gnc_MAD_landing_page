@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+  --background: #171717;
+  --surface: #1d1d1d;
+  --text: #ededed;
+  --muted: #a4a4a4;
+  --accent: #6ca8d9;
+  --line: #343434;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--background);
+  color: var(--text);
+  font: 15px/1.6 "Segoe UI", Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.page-width { width: min(840px, calc(100% - 40px)); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); }
+.navigation { min-height: 58px; display: flex; align-items: center; justify-content: space-between; }
+.brand { color: var(--text); font-weight: 600; }
+.navigation > a:last-child { font-size: 13px; }
+main { min-height: calc(100vh - 128px); }
+.intro { padding: 82px 0 62px; border-bottom: 1px solid var(--line); }
+h1 { max-width: 650px; margin: 0 0 13px; font-size: clamp(30px, 5vw, 42px); font-weight: 500; letter-spacing: -.035em; line-height: 1.2; }
+.intro p { max-width: 560px; margin: 0 0 24px; color: var(--muted); }
+.button { display: inline-block; padding: 9px 16px; border: 1px solid #78b4e5; border-radius: 3px; background: #3478ad; color: #fff; font-size: 13px; }
+.button:hover { background: #3e86bd; text-decoration: none; }
+.button-disabled { margin-top: 5px; border-color: #494949; background: #333; color: #a8a8a8; cursor: not-allowed; }
+.button-disabled:hover { background: #333; }
+.download { padding: 32px 0 42px; }
+h2 { margin: 0 0 3px; font-size: 22px; font-weight: 500; }
+.download-description { margin: 0 0 10px; color: var(--muted); font-size: 13px; }
+.release-details { max-width: 470px; margin: 23px 0 0; }
+.release-details div { display: flex; justify-content: space-between; gap: 20px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+.release-details dt { color: var(--muted); }
+.release-details dd { margin: 0; text-align: right; }
+.release-note { color: var(--muted); font-size: 12px; }
+.release-link { font-size: 13px; }
+footer { display: flex; justify-content: space-between; padding: 16px 0 22px; border-top: 1px solid var(--line); color: #858585; font-size: 12px; }
+footer [hidden], [hidden] { display: none; }
+@media (max-width: 520px) {
+  .intro { padding: 58px 0 46px; }
+  .release-details div { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
