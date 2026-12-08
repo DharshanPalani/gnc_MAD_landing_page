@@ -21,23 +21,21 @@
       <section class="intro" id="home">
         <h1>Mobile app development, made simpler.</h1>
         <p>A straightforward workspace for setting up tools, managing projects, and testing mobile apps.</p>
-        <a class="button" href="#download">Download</a>
       </section>
 
       <section class="download" id="download" aria-labelledby="download-heading">
         <h2 id="download-heading">Download</h2>
         <p class="download-description">Windows installer</p>
         <a class="button button-disabled" data-installer-link href="#download" aria-disabled="true">
-          Installer not available yet
+          Loading latest release…
         </a>
-        <dl class="release-details">
-          <div><dt>Version</dt><dd data-version>Not published</dd></div>
-          <div><dt>Platform</dt><dd data-platform>Not specified</dd></div>
-          <div><dt>File size</dt><dd data-size>Not available</dd></div>
-          <div><dt>Release date</dt><dd data-release-date>Not published</dd></div>
+        <dl class="release-details" aria-live="polite">
+          <div><dt>Version</dt><dd data-version>Loading…</dd></div>
+          <div><dt>Platform</dt><dd data-platform>—</dd></div>
+          <div><dt>File size</dt><dd data-size>—</dd></div>
+          <div><dt>Release date</dt><dd data-release-date>—</dd></div>
         </dl>
-        <p class="release-note" data-release-note>No release notes have been published.</p>
-        <a class="release-link" data-release-link hidden>Release notes</a>
+        <p class="release-note" data-release-note aria-live="polite">Fetching the latest release details…</p>
       </section>
     </main>
 
